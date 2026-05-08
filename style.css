@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+}
+
+/* Login Box */
+.login-container {
+    width: 300px;
+    margin: 100px auto;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+/* Input Fields */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Login Button */
+button {
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+button:hover {
+    background-color: darkblue;
+}
+
+/* Message */
+#message {
+    margin-top: 10px;
+    color: red;
+}
+
+/* Dashboard */
+.dashboard {
+    display: none;
+    text-align: center;
+    margin-top: 50px;
+}
